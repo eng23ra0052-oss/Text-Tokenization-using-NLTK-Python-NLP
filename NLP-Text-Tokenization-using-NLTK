@@ -1,0 +1,15 @@
+!pip install nltk
+
+corpus = "Machine learning is revolutionizing modern technology, enabling computers to learn from data and make intelligent decisions."
+
+print(corpus)
+
+!pip show nltk
+
+import nltk
+nltk.download('punkt_tab')
+
+from nltk.tokenize import word_tokenize
+
+words = word_tokenize(corpus)
+words
